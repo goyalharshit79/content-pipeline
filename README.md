@@ -1,4 +1,4 @@
-# Content research and Reel Kit workspace
+# content-pipeline
 
 This workspace takes a research idea through editorial review, local production, and post review. It keeps the research tools and editorial workflow in Git, with the licensed studio and reel projects on the machine that makes the videos.
 
@@ -6,7 +6,7 @@ This workspace takes a research idea through editorial review, local production,
 | --- | --- |
 | `research/` | Python CLI and MCP tools for collection, enrichment, scoring, briefs, and handoffs |
 | `content-management/` | Weekly queue template, review workflow, and the pinned Instagram Agent Skill source |
-| `studio/` | Local Rahuxai Reel Kit for voice, timing, animation, review, and export |
+| `studio/` | Local content-pipeline studio for voice, timing, animation, review, and export |
 | `reels/` | Local working projects, narration, previews, and finished exports |
 | `to_delete/` | Reviewable archive of superseded material and packaging leftovers |
 
