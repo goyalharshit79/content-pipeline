@@ -1,0 +1,7 @@
+pydantic>=2.6,<3
+python-dotenv>=1,<2
+requests>=2.31,<3
+mcp>=1.2,<2
+yt-dlp>=2024.10.22
+youtube-transcript-api>=0.6.2,<2
+instaloader>=4.13,<5

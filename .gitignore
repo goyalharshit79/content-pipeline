@@ -1,0 +1,25 @@
+/*
+!/.gitignore
+!/.gitmodules
+!/README.md
+!/AGENTS.md
+!/research/
+!/content-management/
+
+# Machine-local configuration, sessions, and credentials.
+**/.env
+**/.env.*
+!**/.env.example
+**/__pycache__/
+**/*.py[cod]
+**/.venv/
+**/node_modules/
+**/cookies.txt
+**/session-*
+**/instagrapi_*.json
+
+# Licensed studio, reel sources and media, and archived materials stay local.
+/studio/
+/reels/
+/to_delete/
+/.env.example

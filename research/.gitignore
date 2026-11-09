@@ -1,0 +1,10 @@
+.venv/
+.env
+.env.*
+!.env.example
+__pycache__/
+*.pyc
+workspace/data/*
+workspace/sessions/*
+workspace/temp_audio/*
+!workspace/**/.gitkeep
