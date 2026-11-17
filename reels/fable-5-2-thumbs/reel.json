@@ -1,0 +1,57 @@
+{
+  "style": "print",
+  "name": "fable-5-2-guide",
+  "cta": {
+    "keyword": "FABLE"
+  },
+  "presenter": {
+    "skin": "#D99A78",
+    "hair": "messy",
+    "hairColor": "#1F1718",
+    "beard": "full",
+    "beardColor": "#2A1E1B",
+    "beanie": false,
+    "glasses": true,
+    "glassesStyle": "square",
+    "glassesColor": "#2B2B30",
+    "glassesW": 5,
+    "top": "collar",
+    "topColor": "#586B52",
+    "innerColor": "#46563F",
+    "accessories": [],
+    "face": "adult"
+  },
+  "captions": {
+    "emphasize": [
+      "Fable",
+      "sixteenth",
+      "trick",
+      "faster",
+      "scores",
+      "double",
+      "shine",
+      "catch",
+      "rule",
+      "Opus",
+      "advisor",
+      "effort",
+      "FABLE"
+    ]
+  },
+  "theme": "studio",
+  "brand": {
+    "handle": ""
+  },
+  "language": "en",
+  "tail": 2.2,
+  "voice": {
+    "provider": "gnani",
+    "gnani_model": "timbre-v3.0",
+    "gnani_voice": "Harshad",
+    "language": "en-IN",
+    "gnani_speed": 1,
+    "speed": 1,
+    "cut_silence": false,
+    "trim_edges": false
+  }
+}

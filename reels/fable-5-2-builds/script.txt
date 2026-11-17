@@ -1,0 +1,13 @@
+Claude built a shooter. It also booted a laptop. And those are just two of the things people showed when Fable five point two launched. Here are five categories, with actual demos.
+
+Start with games. Anthropic's Felix Rieseberg gave it one prompt for Saltline, a rainy cargo-port shooter you can play in your browser. He says it took eight hours and about five hundred and fifty dollars at API rates. Outside Anthropic, Kevin Ngo made a boat ride through eight dreamlike worlds, with Tripo for three-D models and Suno for music.
+
+That same ability to build scenes shows up in video. Rasmic used Fable to make a motion explainer for Convex. And Higgsfield announced a three-day free trial for its media tools inside Claude. It rolls into a paid Ultra plan unless you cancel.
+
+Then there's science. Anthropic reports that Fable completed a calculation about how black holes form in tiny model universes. A thousand Fable agents also turned the existing proof of Fermat's Last Theorem into a computer-checkable proof in thirty hours.
+
+From the page to the workbench. Fable designed the boards, cases and software for three gadgets, including a handheld virtual pet. Diode's engineers built them. And inside Anthropic, a separate agent team spent eight days building a prototype operating system that actually boots.
+
+What does this look like at work? Jump Trading tested Fable on a simulated research workflow. In one run, it planned experiments, wrote code and submitted jobs. And Ethan Mollick had it build Prebid Brief, a demo that turns public meeting agendas into sales leads. He stopped at the demo.
+
+If this feels like a lot, you can start with one small thing you'd actually use. Comment FABLE and I'll send you the full PDF, with the demos and a starter prompt you can try today.

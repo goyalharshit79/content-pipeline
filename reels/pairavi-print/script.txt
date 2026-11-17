@@ -1,0 +1,13 @@
+A bank ignores your complaint. You get ninety days to escalate, and then the door shuts. Nobody tells you. I asked Fable five point two to build the one thing the world needs right now. It didn't build a game.
+
+It built this. <pauses> I gave it no country and no hints, yet it built it for India. And the reason is the part nobody expects.
+
+First, what does it do? You type what happened. It tells you your next move, writes the letter, and counts every deadline, each one tied to the actual clause.
+
+<pauses> But the reason it chose this is how it sees the problem. People don't lose these fights on the facts. They lose on stamina. The silence, the form nobody mentioned, the window that closed quietly.
+
+So it covers banks and UPI, insurance, sellers, and RTI. All of it stays on your phone.
+
+<pauses> Now, the honest part. It's a starter demo, not a finished product. If you want to build it with me, I'm open to collaborating.
+
+So what do you think Fable got right, and what's missing? Leave any comment and I'll send you the GitHub link.

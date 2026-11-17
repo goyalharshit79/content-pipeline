@@ -1,0 +1,179 @@
+{
+  "revision": 2,
+  "preserved_prefix_seconds": 25.72,
+  "preserved_prefix_words": 75,
+  "replacement_segment": "D:\\Personal Stufff\\reel\\content-pipeline\\reels\\kharch-ai-part-2\\build\\revisions\\v2-narration\\audio\\vo.mp3",
+  "replacement_word_alignment": {
+    "matched_character_fraction": 1.0,
+    "interpolated_characters": 0,
+    "script_words": 32,
+    "recognized_words": 32,
+    "recognized": [
+      [
+        "M",
+        0.0,
+        0.18
+      ],
+      [
+        "C",
+        0.18,
+        0.36
+      ],
+      [
+        "P",
+        0.36,
+        0.56
+      ],
+      [
+        "lets",
+        0.56,
+        0.78
+      ],
+      [
+        "connected",
+        0.78,
+        1.22
+      ],
+      [
+        "AI",
+        1.22,
+        1.58
+      ],
+      [
+        "apps",
+        1.58,
+        1.98
+      ],
+      [
+        "call",
+        1.98,
+        2.22
+      ],
+      [
+        "those",
+        2.22,
+        2.46
+      ],
+      [
+        "transaction",
+        2.46,
+        2.96
+      ],
+      [
+        "tools.",
+        2.96,
+        3.48
+      ],
+      [
+        "Need",
+        3.8,
+        4.36
+      ],
+      [
+        "a",
+        4.36,
+        4.48
+      ],
+      [
+        "solution",
+        4.48,
+        4.8
+      ],
+      [
+        "like",
+        4.8,
+        5.0
+      ],
+      [
+        "this?",
+        5.0,
+        5.26
+      ],
+      [
+        "Message",
+        5.92,
+        6.18
+      ],
+      [
+        "me.",
+        6.18,
+        6.5
+      ],
+      [
+        "In",
+        6.88,
+        6.96
+      ],
+      [
+        "part",
+        6.96,
+        7.2
+      ],
+      [
+        "three,",
+        7.2,
+        7.68
+      ],
+      [
+        "the",
+        8.18,
+        8.28
+      ],
+      [
+        "tech",
+        8.28,
+        8.52
+      ],
+      [
+        "stack,",
+        8.52,
+        8.82
+      ],
+      [
+        "authentication,",
+        9.24,
+        9.72
+      ],
+      [
+        "and",
+        10.32,
+        10.44
+      ],
+      [
+        "how",
+        10.44,
+        10.72
+      ],
+      [
+        "M",
+        10.72,
+        11.08
+      ],
+      [
+        "C",
+        11.08,
+        11.36
+      ],
+      [
+        "P",
+        11.36,
+        11.62
+      ],
+      [
+        "tools",
+        11.62,
+        11.94
+      ],
+      [
+        "work.",
+        11.94,
+        12.26
+      ]
+    ]
+  },
+  "speed": 1.0,
+  "internal_pauses_removed": 0,
+  "caption_acronyms": "M C P joined as MCP without changing the audio",
+  "last_spoken_word_end": 37.98,
+  "expected_export_seconds": 39.88
+}

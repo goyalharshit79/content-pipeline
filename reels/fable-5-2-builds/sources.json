@@ -1,0 +1,16 @@
+{
+ "checked": "2026-11-10",
+ "sources": [
+   {"project":"Saltline","kind":"original demo and builder report","url":"https://x.com/felixrieseberg/status/2119925633564463609","play":"https://claude.ai/artifact/BGY1SztrAYcJQHSsnHHGmp","asset":"salt-open / salt-warehouse / salt-docks","credit":"Felix Rieseberg"},
+   {"project":"What the Water Keeps","kind":"original creator demo","url":"https://x.com/kevin_t_ngo/status/2119868968307695818","asset":"boat-sun / boat-blossom / boat-night","credit":"Kevin Ngo"},
+   {"project":"Convex explainer","kind":"original creator demo","url":"https://x.com/Rasmic/status/2119919466163093768","asset":"convex","credit":"Rasmic"},
+   {"project":"Bombay bazaar","kind":"original Three.js animation","url":"https://x.com/higgsfield_ai/status/2119918834841010320","asset":"bazaar","credit":"Higgsfield"},
+   {"project":"Higgsfield MCP trial","kind":"offer announcement and renewal terms","url":"https://x.com/higgsfield/status/2119884452054937656","terms":"https://xitter.gq/higgsfield/with_replies","connector":"https://higgsfield.ai/mcp?tab=claude"},
+   {"project":"Hawking–Page transition","kind":"preprint","url":"https://hexagonmath.org/2611.00175v1","asset":"physics.jpg","credit":"Anthropic / Hexagon"},
+   {"project":"Fermat formalization","kind":"reported research experiment","url":"https://claude.dev/blog/safely-scaling-multi-agent-teams-with-fable-5-2/","asset":"fermat.jpg","credit":"Anthropic"},
+   {"project":"Electronics prototypes","kind":"official demo","url":"https://www.anthropic.com/research/claude-electronics-design","asset":"hardware / devices.jpg","credit":"Anthropic + Diode"},
+   {"project":"Prototype OS","kind":"official demo","url":"https://www.anthropic.com/claude-fable-and-mythos-5-2#coding","asset":"os","credit":"Anthropic"},
+   {"project":"Jump Trading","kind":"reported proxy test","url":"https://www.anthropic.com/claude-fable-and-mythos-5-2#research-and-analysis","asset":"jump.jpg","credit":"Anthropic"},
+   {"project":"Prebid Brief","kind":"site capture of working prototype","url":"https://prebid-brief-demo.netlify.app/","report":"https://www.oneusefulthing.org/p/fable-52-and-jagged-agi","asset":"prebid.jpg / prebid-detail.jpg","credit":"Ethan Mollick"}
+ ]
+}

@@ -1,0 +1,5 @@
+A spending answer has a real backend behind it.
+Here’s Kharch AI’s stack, how the remote MCP connection is authorized, and how a tool filters your saved transactions before returning an answer.
+Got an everyday problem you want to solve? DM me what it is.
+
+#KharchAI #MCP #BuildInPublic #AIProjects #Automation

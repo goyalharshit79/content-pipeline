@@ -1,0 +1,28 @@
+[
+  {
+    "part": 1,
+    "file": "D:\\Personal Stufff\\reel\\content-pipeline\\reels\\kharch-ai-part-1\\out\\v2\\kharch-ai-part-1-v2.mp4",
+    "seconds": 30.4,
+    "resolution": "1080x1920",
+    "fps": 30,
+    "video": "h264",
+    "audio": "aac",
+    "opening_hold_frames": 30,
+    "first_30_frames_max_mean_pixel_difference": 0.002869,
+    "first_0_95_seconds_audio_peak": 0.0,
+    "first_second_audio_peak": 0.00010417905286885798
+  },
+  {
+    "part": 2,
+    "file": "D:\\Personal Stufff\\reel\\content-pipeline\\reels\\kharch-ai-part-2\\out\\v2\\kharch-ai-part-2-v2.mp4",
+    "seconds": 39.866667,
+    "resolution": "1080x1920",
+    "fps": 30,
+    "video": "h264",
+    "audio": "aac",
+    "opening_hold_frames": 30,
+    "first_30_frames_max_mean_pixel_difference": 0.002673,
+    "first_0_95_seconds_audio_peak": 0.0,
+    "first_second_audio_peak": 0.00030757649801671505
+  }
+]

@@ -1,0 +1,15 @@
+from pathlib import Path
+import json
+
+p=Path(__file__).resolve().parent.parent/'kharch-ai-part-2'
+review=json.loads((p/'build/revisions/v2-approved/quality-review.json').read_text(encoding='utf-8'))
+review.update({
+ 'draftRevision':'893b12cce79661745d0fa04d3616bcb48376c889e41d2a7e59da22b76b8ca8a7',
+ 'hookAndPayoff':'The user-approved story and all spoken words are preserved. Full spending-tracking hook is visible at frame zero. Transaction emails lead to AI extraction and categorization, saved records, dashboard and chat. At 23.60s MCP connects AI apps to the transaction tools. The invitation starts at 27.78s; the explicit Part 3 promise begins at 30.58s and names the stack, authentication and MCP tools. Active story 36.64s; release 37.64s including the silent thumbnail hold.',
+ 'visualFlow':'Inspected every shot middle and both sides of every cut in build/inspection-current/sheet-1.jpg through sheet-5.jpg, extracted from the full v3 draft. The wallet and receipt hook, email input, parser, storage drawer, actual app screens, MCP bridge and Part 3 board preserve the approved composition. Examples: extraction 11.80-12.80s; storage 15.12-16.47s; MCP bridge 23.70-25.63s; tool list 25.80-27.71s; final board 31.82-36.44s. Every scene uses the regenerated word clock and the correct saved green-shirt mascot. Desktop live playback was attempted in both browser and native player; the automation helper could not reliably target playback, so no claim of completed live review is made. Temporal review used the full draft cut-adjacent strips and the pace measurement instead.',
+ 'captionsAndFraming':'Inspected the complete zero-frame hook, all cut-adjacent frames and shot middles at phone size. Correct MCP caption is retained; stack, authentication and MCP tool highlights follow the new words. DM handle and Part 3 teaser remain clear of the lower platform area. Screenshot data is the supplied historical example. No visual or wording changes were introduced for this voice-only revision.',
+ 'audio':'Regenerated the complete 103-word narration in one Harshad request at native/post speed 1.0, with no silence removal. All excitement, slow and other emotional cues were removed. The only tags are intentional pauses before the problem invitation and Part 3 transition. Canonical plain spoken words are unchanged against the archived approved v2 script. Independent ASR aligns all 103 words with 99 percent character agreement; report vo_raw/alignment-v3.json. Speech ends 35.74s, followed by a .9s visual tail. Studio sound mix was regenerated and cue timing inspected against the new word clock; 25 effects retained and 12 crowded effects removed by the kit. Audio assessment is transcript, cue and signal based; no subjective listening claim. The exported opening hold and encoding are independently verified after release.'
+})
+assert ''.join((p/'script.txt').read_text(encoding='utf-8').split()).count('<pauses>')==2
+(p/'quality-review.json').write_text(json.dumps(review,indent=2),encoding='utf-8')
+print('Updated editorial record for observed v3 draft.')

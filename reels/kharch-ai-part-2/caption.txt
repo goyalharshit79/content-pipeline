@@ -1,0 +1,5 @@
+An everyday frustration became a working app.
+This is how Kharch AI turns transaction emails into saved expenses, a dashboard, and MCP tools for connected AI apps.
+Need a solution like this? DM me. Part 3 goes deeper into the tech stack, authentication, and MCP tool calls.
+
+#KharchAI #BuildInPublic #AIProjects #Automation #ProblemSolving

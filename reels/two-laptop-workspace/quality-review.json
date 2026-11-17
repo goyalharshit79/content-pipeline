@@ -1,0 +1,9 @@
+{
+  "draftRevision": "d547669f23982bbfffd48a698a018f11bf9de4948c5c076d23bd6303f73574a9",
+  "verdict": "pass",
+  "hookAndPayoff": "Frame 0 shows TWO LAPTOPS / ONE WORKSPACE with both machines joined by the job ribbon already in motion; the promise (control the second laptop from the primary) is paid off by the render and developer-agent scenes and the ChatGPT/Codex control desk, ending on the LAPTOP checklist CTA.",
+  "claimsAndSources": "No external factual claims. The workflow is the owner's own setup, documented in D:/HQ/SETUP.md and the owner-described examples listed in sources.json; the script states remote tools must be configured and both laptops online, and the reel claims no benchmarks or counts.",
+  "visualFlow": "Sampled draft frames at 0, 3, 10, 16, 21, 26, 31, 36 and 40 s: the same A/B rail and machine pair carry across scenes; 0 s ONE WORKSPACE tag, 10 s REEL RENDER on the worker, 16 s VIDEO/CODE tiles, 21 s TWO DIFFERENT JOBS, 26 s globe route, 31 s control desk, 40 s checklist; the kicks land on stressed words and the pace gate passes (energy 5.98, 0.72 hits/s, 10% still).",
+  "captionsAndFraming": "Checked the sampled frames at phone size (540x960): captions sit in the top zone, labels are legible, the host stays bottom-right below the hero. Not checked on a real phone or with the sound off.",
+  "audio": "Checked build/sfx.json: whooshes at each scene cut (7.48, 14.14, 17.9 s ...) and clicks and ticks on state changes, all at -9 to -12 dB. I did not listen to the mix, so cue timing against the voice is checked from the cue list only."
+}

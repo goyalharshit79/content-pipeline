@@ -1,0 +1,10 @@
+{
+  "checked": "2026-11-10",
+  "sources": [
+    {"claim": "Fable 5.2 launch 9 Nov 2026; up to 30% faster than 5.1; ~55% fewer safeguard blocks; Remote Labor Index 41.3% vs Opus 5.5 21.3%; AutomationBench Gemini 4 Carbon 53.9% vs Fable 51.4%; blocks most cybersecurity + research biology; HLE at Low effort matches Opus 5.5 top score for under one-tenth of the cost; start with Opus 5.5 for most coding/knowledge tasks; use cases (migrations, multi-agent coding, research, hardware)", "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2"},
+    {"claim": "/advisor fable; Opus 5/5.5 main accepts a Fable advisor; advisor consulted at decision points", "url": "https://code.claude.com/docs/en/advisor"},
+    {"claim": "Pro and standard Team seats get Fable until November 16, up to half of weekly limits (secondary, citing Claude Help Center launch-offers page)", "url": "https://madrobot.blog/2026/11/09/claude-fable-5-2-released-price-benchmarks/"},
+    {"claim": "Fable 50% weekly cap; outside launch offers Pro uses usage credits", "url": "https://support.claude.com/en/articles/15424964-claude-fable-models-on-your-plan"},
+    {"claim": "Gnani Timbre v3.0 audio tags", "url": "https://docs.gnani.ai/api/TTS/tts-audio-tags.md"}
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "style": "print",
+  "name": "kharch-ai-part-3",
+  "cta": {
+    "keyword": "BUILD"
+  },
+  "presenter": {
+    "skin": "#D99A78",
+    "hair": "messy",
+    "hairColor": "#1F1718",
+    "beard": "full",
+    "beardColor": "#2A1E1B",
+    "beanie": false,
+    "glasses": true,
+    "glassesStyle": "square",
+    "glassesColor": "#2B2B30",
+    "glassesW": 5,
+    "top": "collar",
+    "topColor": "#586B52",
+    "innerColor": "#46563F",
+    "accessories": [],
+    "face": "adult",
+    "dock": {
+      "x": 871,
+      "y": 1980,
+      "s": 0.69
+    }
+  },
+  "captions": {
+    "emphasize": [
+      "Claude",
+      "money",
+      "MCP",
+      "React",
+      "FastAPI",
+      "Supabase",
+      "Gemini",
+      "FastMCP",
+      "OAuth",
+      "token",
+      "user",
+      "search",
+      "result",
+      "dashboard",
+      "Message"
+    ]
+  },
+  "theme": "studio",
+  "brand": {
+    "handle": "@aiwithharshit"
+  },
+  "language": "en-IN",
+  "voice": {
+    "provider": "gnani",
+    "gnani_model": "timbre-v3.0",
+    "gnani_voice": "Harshad",
+    "gnani_speed": 1.0,
+    "speed": 1.0,
+    "cut_silence": false
+  },
+  "tail": 0.9
+}

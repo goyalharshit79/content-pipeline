@@ -1,25 +1,34 @@
-/*
-!/.gitignore
-!/.gitmodules
-!/README.md
-!/AGENTS.md
-!/research/
-!/content-management/
+# content-pipeline: push only what cannot be regenerated.
+# Restore on a new machine: git clone, then `cd studio && npm install && npm run browser`
+# (and recreate studio/.venv and .env from .env.example).
 
-# Machine-local configuration, sessions, and credentials.
+# Secrets and machine-local state: never in Git.
 **/.env
 **/.env.*
 !**/.env.example
+**/cookies.txt
+**/session-*
+**/instagrapi_*.json
 **/__pycache__/
 **/*.py[cod]
 **/.venv/
 **/node_modules/
-**/cookies.txt
-**/session-*
-**/instagrapi_*.json
 
-# Licensed studio, reel sources and media, and archived materials stay local.
-/studio/
-/reels/
+# Frozen/obsolete leftovers and research snapshots.
 /to_delete/
-/.env.example
+/MOVED_TO_WORKER.txt
+!/research/workspace/*/data/.gitkeep
+!/research/workspace/*/sessions/.gitkeep
+
+# Rebuildable render output inside every reel project.
+/reels/**/build/
+/reels/**/out/
+/reels/**/stills/
+/reels/**/*.zip
+/reels/**/*.mp4
+/reels/**/*.mov
+/reels/**/*.mkv
+
+# OS/editor junk.
+Thumbs.db
+.DS_Store

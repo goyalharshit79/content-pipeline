@@ -1,0 +1,3 @@
+# Production spec
+
+Vertical editorial reel, ~104 s active, plus the kit's silent thumbnail hold. The first 2.5 s use real footage of two distinct outputs. Five numbered chapters, 24 word-cued shots. Primary project titles ≥ 68 px, captions 72 px and source credits ≥ 27 px. Key copy stays above y 1540. The evidence window never widens past x 950. Default footage fits uncropped to preserve the author's framing, with deliberate crops on documentation only. Motion uses a fast page drop, film advance and underlines rather than full-screen strobing. Original clips are muted. Tests and preprints carry evidence type, and the connector mention includes paid renewal in voice and on screen.

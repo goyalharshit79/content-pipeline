@@ -36,7 +36,8 @@ $py = '.\.venv\Scripts\python.exe'
 & $py cli.py youtube fetch-channel --channel-id '@CHANNEL' --max-results 20
 & $py cli.py instagram fetch-reels --username 'USERNAME' --max-count 5 --method instaloader
 & $py cli.py analysis calculate-outliers --raw-data-filepath 'PATH_FROM_RESULT' --min-outlier-multiplier 2.5
-& $py cli.py analysis build-payload --outliers-filepath 'PATH_FROM_RESULT'
+& $py cli.py analysis triage --outliers-filepath 'OUTLIERS_PATH_FROM_RESULT' --niche 'NICHE'
+& $py cli.py analysis build-payload --outliers-filepath 'TRIAGED_OUTPUT_PATH'
 ```
 
 Run analysis separately for each video dataset. Each command emits JSON; inspect `status`, warnings and enrichment notes. `partial` means some evidence is missing, and `error` exits nonzero. Creator median requires at least three videos; subscriber-based comparisons are labeled proxies. Items with no usable baseline are counted as unscored. Zero or unavailable view counts are treated as unscored; velocity is null when views or publication date are absent or invalid. The first-15-second transcript uses timed segments and can include the end of a segment crossing the boundary; it is not a word-precise cut. Missing transcript text is never replaced by a caption in the spoken hook field.
@@ -60,6 +61,8 @@ Omit a payload if unavailable. Once the user chooses an idea, create or identify
 ```
 
 This writes `research-handoff.json` without overwriting an existing handoff. The reel kit reads it during script writing; it does not automatically render or publish. The reel project should be created using its normal `kit start` command before handoff.
+
+Before enrichment, `analysis triage` cheaply checks niche relevance and reusability with Jev and writes `{run_id}_triaged.json` beside the input, ready for `analysis build-payload`. When `TYPESAFE_API_KEY` is set, titles, captions or descriptions, and existing hook text (up to 2000 characters per item) are sent to TypeSafe. Both probabilities must meet `--min-prob` (default 0.5); missing keys and failed requests pass items through with `triage: null`. Optional `--max-items N` caps requests in input order; remaining items also pass through without assessment. The JSON summary reports counts, failed requests, input tokens, and the output path.
 
 ## MCP and tests
 

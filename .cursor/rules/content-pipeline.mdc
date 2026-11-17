@@ -1,0 +1,5 @@
+---
+description: Make Instagram reels / TikToks / Shorts / explainers / talking-head edits with the content-pipeline studio
+alwaysApply: true
+---
+This folder is the content-pipeline studio workspace. For any reel/video request, read and follow studio/KIT.md (KIT_DIR = studio/). Reels go in reels/<slug>/.

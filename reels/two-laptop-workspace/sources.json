@@ -1,0 +1,21 @@
+{
+    "checked":  "2026-11-16",
+    "sources":  [
+                    {
+                        "claim":  "Personal workflow: A controls B; project map and hub track ownership and jobs",
+                        "url":  "file:///D:/HQ/SETUP.md",
+                        "type":  "local primary setup documentation"
+                    },
+                    {
+                        "claim":  "SSH access and reel project creation on B verified",
+                        "url":  "ssh://worker/D:/Reels/content-pipeline",
+                        "type":  "direct observation"
+                    },
+                    {
+                        "claim":  "Reel generation and developer-agent work while CNN training runs on primary laptop",
+                        "url":  "conversation://owner-request/2026-11-16",
+                        "type":  "owner-described workflow examples"
+                    }
+                ],
+    "uncertainty":  "Remote tools must be configured and both laptops online. Concurrent examples are possible workflows, not verified currently running jobs. Script approval is still pending."
+}

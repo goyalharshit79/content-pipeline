@@ -1,0 +1,54 @@
+{
+    "brand":  "@aiwithharshit",
+    "uncertainties":  [
+                          "Feedback loop is documented workflow; no account-specific improvement is claimed.",
+                          "Publishing is a separate manual or separately authorized action.",
+                          "Final duration depends on approved narration."
+                      ],
+    "length_estimate":  "About40seconds, to be confirmed by approved narration.",
+    "angle":  "One idea travels through a working miniature factory, becomes a reel and can loop back when a cut fails.",
+    "sources":  [
+                    {
+                        "path":  "README.md",
+                        "section":  "Run the workflow",
+                        "claim":  "Research, brief approval, local production, publication handoff and post review"
+                    },
+                    {
+                        "path":  "AGENTS.md",
+                        "section":  "Reel flow",
+                        "claim":  "Owner script approval, voice check, design/build/release and performance lessons"
+                    },
+                    {
+                        "path":  "studio/KIT.md",
+                        "section":  "C-G",
+                        "claim":  "Word-timed production, editorial review, correction and verified export"
+                    },
+                    {
+                        "path":  "research/README.md",
+                        "section":  "Research and review",
+                        "claim":  "Candidate filtering, source verification and selected-idea handoff"
+                    },
+                    {
+                        "path":  "studio/playbook/lessons.md",
+                        "section":  "From the user",
+                        "claim":  "Miniature stations must visibly work and depict their real steps"
+                    }
+                ],
+    "promise":  "Understand the complete workflow, the owner approval gate and the review/feedback loops",
+    "topic":  "Part 1: a complete idea-to-reel pipeline overview",
+    "audience":  "Creators curious about building an AI-assisted content workflow",
+    "structure_authorization":  "User accepted the nine-part structure and working miniature demo, and asked to start first episode.",
+    "strongest_supported_takeaway":  "Rendering does not complete production: rejected cuts return for repairs before release.",
+    "counts":  {
+                   "type":  "none",
+                   "note":  "No competitor view counts, cost figures or account performance metrics are used."
+               },
+    "cta":  "Follow every part to understand each process; receive the entire pipeline free at the end of the series.",
+    "giveaway":  {
+                     "price":  "free",
+                     "authorized_by":  "Owner request on 2026-11-17",
+                     "distribution":  "owner-authored workflow and tools; licensed studio/vendor files and credentials excluded; resolve packaging before publishing offer",
+                     "timing":  "end of nine-part series",
+                     "delivery":  "to be prepared"
+                 }
+}

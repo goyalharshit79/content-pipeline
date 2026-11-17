@@ -24,6 +24,7 @@ from src.tools.youtube_tools import (
     yt_search_niche_videos as _yt_search_niche_videos,
 )
 from src.utils import to_serializable
+from src.tools.triage_tools import triage_outliers as _triage_outliers
 from src.brief import build_brief as _build_brief, handoff as _handoff
 
 mcp = FastMCP("content-research-outlier-tools")
@@ -128,6 +129,15 @@ def calculate_outliers(
         top_n=top_n,
     )
     return to_serializable(result)
+
+
+@mcp.tool()
+def triage_outliers(
+    outliers_filepath: str, niche: str, min_prob: float = 0.5,
+    max_items: int | None = None,
+) -> Dict[str, Any]:
+    """Filter outliers with Jev before enrichment; unavailable decisions pass through."""
+    return to_serializable(_triage_outliers(outliers_filepath, niche, min_prob, max_items))
 
 
 @mcp.tool()

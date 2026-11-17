@@ -1,0 +1,12 @@
+<excited> I run my job, my side projects and this Instagram page on Claude's twenty dollar plan. <pauses> And I almost never hit the limit.
+The trick is the right workflow, because the popular one burns your week.
+So let's start small. Workflow one is a single session, plan first. For one clear job, like a bug fix, ask for the plan before the code.
+<sigh> But here's the mistake I made for months.
+Claude rereads the whole chat on every message. So one long, messy chat costs more with every reply.
+Which is why workflow two is separate sessions for separate work. My reels in one, my app in another, and a fresh start when a job's done.
+Now, the popular one. <pauses> <whispers> It can eat your whole week in one afternoon.
+Workflow three is an orchestrator with worker agents. One Claude splits a big job, and the workers research in parallel.
+<slow> But Anthropic says multi-agent setups use about fifteen times the tokens of a normal chat.
+So here's my rule. Small job? One session. Separate jobs? Separate sessions. Big research? Workers, on a cheaper model.
+That's how twenty dollars covers everything.
+<excited> Comment WORKFLOW and I'll send you my cheat sheet, with the exact commands for each one.

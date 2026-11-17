@@ -1,0 +1,15 @@
+<excited> Fable five point two just dropped, and it's in your Claude plan only until November sixteenth. Here's when to use it, and the trick that makes it last.
+
+First, what is it? Anthropic's most powerful public model, built for the hardest technical work. Next to five point one, it's up to thirty percent faster, and it trips its safety filters less than half as often.
+
+But speed is the easy part. <pauses> The scores are where it pulls away. On real remote-work projects, Fable scores forty-one percent. Opus five point five scores twenty-one. <slow> That's nearly double.
+
+So where does it shine? Long, open-ended work: big code migrations, multi-agent builds, deep research.
+
+<pauses> Now, the catch. It blocks most security and biology work, Gemini four Carbon beats it on business automation, and it eats your usage much faster.
+
+So here's the rule. Give Fable the one hard problem you've been putting off. For quick questions and everyday coding, Anthropic itself says start with Opus.
+
+Which brings us to the trick. <excited> Keep Opus as your main model and type slash advisor fable. Opus does the routine work and only calls Fable for the big decisions. And try low effort first. On one tough exam, it matched Opus's best score for under a tenth of the cost.
+
+Spend your Fable time before the sixteenth. Comment FABLE and I'll send you the full setup.

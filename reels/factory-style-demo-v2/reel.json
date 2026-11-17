@@ -1,0 +1,30 @@
+{
+    "style":  "depth",
+    "name":  "factory-style-demo-v2",
+    "theme":  "ochre",
+    "language":  "en-IN",
+    "tape":  false,
+    "tiles":  {
+                  "keys":  [
+                               "idea",
+                               "research",
+                               "script",
+                               "approve",
+                               "Follow"
+                           ],
+                  "perTile":  3
+              },
+    "length":  14,
+    "tail":  2.1667,
+    "bloom":  0.08,
+    "grain":  0.014,
+    "lift":  0.018,
+    "exposure":  0.92,
+    "voice":  {
+                  "provider":  "gnani",
+                  "gnani_voice":  "Harshad",
+                  "gnani_model":  "timbre-v3.0",
+                  "speed":  1.0,
+                  "cut_silence":  false
+              }
+}

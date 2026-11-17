@@ -1,0 +1,9 @@
+How does Claude know where my money went?
+It calls Kharch AI's tools through MCP.
+React shows the app, FastAPI runs the backend, and Supabase stores the expenses.
+Gemini extracts and categorizes the bank-email transactions.
+<pauses>FastMCP exposes the tools; OAuth authorizes the remote connection.
+The server verifies your token, then filters expenses by your user ID.
+So a question becomes a search transactions call, and the result goes back to Claude.
+That's how the same saved expenses power the dashboard and your AI chat.
+<pauses>Need something like this? Message me your problem.

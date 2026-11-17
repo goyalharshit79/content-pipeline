@@ -1,0 +1,40 @@
+{
+    "name":  "content-factory-01-overview",
+    "voice":  {
+                  "speed":  1,
+                  "provider":  "gnani",
+                  "gnani_speed":  1,
+                  "cut_silence":  false,
+                  "gnani_model":  "timbre-v3.0",
+                  "gnani_voice":  "Harshad"
+              },
+    "language":  "en-IN",
+    "style":  "depth",
+    "tape":  false,
+    "brand":  {
+                  "handle":  "@aiwithharshit"
+              },
+    "theme":  "ochre",
+    "length":  39,
+    "tail":  0.99,
+    "bloom":  0.08,
+    "grain":  0.014,
+    "lift":  0.018,
+    "exposure":  0.92,
+    "tiles":  {
+                  "perTile":  3,
+                  "keys":  [
+                               "free",
+                               "research",
+                               "brief",
+                               "script",
+                               "approve",
+                               "timings",
+                               "animation",
+                               "fail",
+                               "fixes",
+                               "results",
+                               "Follow"
+                           ]
+              }
+}

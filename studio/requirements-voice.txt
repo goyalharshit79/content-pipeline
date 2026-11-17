@@ -1,0 +1,2 @@
+# Gnani calls use Python's standard library. Whisper supplies local word timing.
+faster-whisper==1.2.1

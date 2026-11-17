@@ -31,7 +31,7 @@ from src.utils import (
 def _extract_run_id_from_filepath(filepath: str) -> str:
     """Derive the base run_id from a `{run_id}_raw.json` or `{run_id}_outliers.json` filename."""
     stem = Path(filepath).stem
-    clean = re.sub(r"_(raw|outliers|ideation_payload)$", "", stem)
+    clean = re.sub(r"_(raw|outliers|triaged|ideation_payload)$", "", stem)
     return clean or generate_run_id("analysis")
 
 

@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Fable 5.2 Setup Guide</title>
+<style>
+@font-face{font-family:Barlow;src:url(../../../studio/fonts/BarlowCondensed-ExtraBold.ttf);font-weight:800}
+@font-face{font-family:Barlow;src:url(../../../studio/fonts/BarlowCondensed-Bold.ttf);font-weight:700}
+@font-face{font-family:Oswald;src:url(../../../studio/fonts/Oswald-var.ttf)}
+@font-face{font-family:Figtree;src:url(../../../studio/fonts/Figtree-var.ttf)}
+@font-face{font-family:JBM;src:url(../../../studio/fonts/JetBrainsMono-700-normal.woff2);font-weight:700}
+@font-face{font-family:JBM;src:url(../../../studio/fonts/JetBrainsMono-500-normal.woff2);font-weight:500}
+:root{--paper:#F5EFE6;--card:#FFFDF9;--ink:#191614;--red:#F2542D;--grey:#8a8076;--dark:#15161A;--navy:#1E2A44}
+@page{size:1080px 1350px;margin:0}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--paper);color:var(--ink);font-family:Figtree,sans-serif;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.page{width:1080px;height:1350px;padding:84px 80px 70px;position:relative;overflow:hidden;page-break-after:always;background:var(--paper)}
+.page:last-child{page-break-after:auto}
+.tab{display:inline-flex;align-items:center;gap:14px;font-family:Oswald;font-size:26px;letter-spacing:2px;text-transform:uppercase}
+.tab b{background:var(--red);color:#fff;border-radius:50%;width:46px;height:46px;display:grid;place-items:center;font-family:Barlow;font-size:28px}
+h1{font-family:Barlow;font-weight:800;font-size:112px;line-height:.95;text-transform:uppercase;margin:28px 0 18px}
+h2{font-family:Barlow;font-weight:800;font-size:84px;line-height:.98;text-transform:uppercase;margin:26px 0 22px}
+.hot{color:var(--red);text-decoration:underline;text-decoration-color:var(--ink);text-decoration-thickness:10px;text-underline-offset:10px}
+p,li{font-size:31px;line-height:1.42}
+p+p{margin-top:16px}
+.lead{font-size:34px;color:#3a332e}
+.card{background:var(--card);border:3px solid var(--ink);border-radius:26px;box-shadow:12px 14px 0 var(--ink);padding:30px 36px}
+.term{background:var(--dark);border:3px solid var(--ink);border-radius:22px;box-shadow:12px 14px 0 var(--ink);overflow:hidden;font-family:JBM}
+.term .bar{display:flex;gap:10px;align-items:center;padding:16px 22px;border-bottom:2px solid #2a2b30}
+.term .bar i{width:15px;height:15px;border-radius:50%;background:#555;display:block}
+.term .bar i:first-child{background:var(--red)}
+.term .bar span{margin-left:auto;color:#8a8076;font-size:20px;font-weight:500}
+.term pre{padding:26px 30px 30px;font-family:JBM;font-size:30px;line-height:1.55;color:#E9E4DC;white-space:pre-wrap}
+.term .cmd{color:#fff;font-weight:700}.term .dim{color:#8a8076;font-weight:500}.term .ok{color:#7BD88F;font-weight:700}.term .acc{color:var(--red);font-weight:700}
+.cap{font-family:Oswald;font-size:21px;letter-spacing:1.5px;color:var(--grey);text-transform:uppercase;margin-top:22px}
+.row{display:flex;gap:40px;align-items:flex-start}
+.shot{border:3px solid var(--ink);border-radius:22px;box-shadow:10px 12px 0 var(--ink);overflow:hidden;background:#fff}
+.shot img{display:block;width:100%;object-fit:cover;object-position:top}
+.pill{display:inline-block;background:var(--ink);color:#fff;font-family:Oswald;letter-spacing:2px;font-size:24px;padding:10px 22px;border-radius:40px;text-transform:uppercase}
+.pill.red{background:var(--red)}
+code{font-family:JBM;font-weight:700;background:#E6E3DC;border-radius:8px;padding:2px 10px;font-size:.92em}
+.note{border-left:10px solid var(--red);background:var(--card);padding:22px 28px;border-radius:0 18px 18px 0;margin-top:30px}
+.note p{font-size:28px}
+.foot{position:absolute;left:80px;right:80px;bottom:40px;display:flex;justify-content:space-between;font-family:Oswald;font-size:20px;letter-spacing:2px;color:var(--grey);text-transform:uppercase}
+ul{padding-left:36px}li{margin:8px 0}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:34px}
+.two h3{font-family:Barlow;font-weight:800;font-size:46px;text-transform:uppercase;margin-bottom:10px}
+.two li{font-size:27px;margin:4px 0}
+table{width:100%;border-collapse:collapse;font-size:28px}
+td{padding:16px 10px;border-bottom:2px solid #E0D6C8;vertical-align:top}
+td:first-child{font-family:JBM;font-weight:700;font-size:26px;white-space:nowrap;padding-right:28px}
+.src{font-size:20px;line-height:1.5;color:#5a524b;word-break:break-all}
+</style></head><body>
+
+<!-- 1 · COVER -->
+<section class="page">
+  <div class="tab"><b>★</b> Fable 5.2 · setup guide</div>
+  <h1>Make Fable 5.2<br><span class="hot">last all week</span></h1>
+  <p class="lead">The exact settings from the reel, step by step: when to use Fable, the advisor trick, and the effort setting that saves your limit.</p>
+  <div class="row" style="margin-top:44px">
+    <div class="shot" style="width:350px;flex:none"><img src="img/cover.png"></div>
+    <div class="card" style="flex:1">
+      <div class="pill red">Inside</div>
+      <ul style="margin-top:22px">
+        <li>Fable 5.2 in 30 seconds</li>
+        <li>Before you start (plan + version)</li>
+        <li><b>Step 1</b> · Opus as your main model</li>
+        <li><b>Step 2</b> · <code>/advisor fable</code></li>
+        <li><b>Step 3</b> · Start on low effort</li>
+        <li><b>Step 4</b> · Fable for the one hard problem</li>
+        <li>Cheat sheet</li>
+      </ul>
+    </div>
+  </div>
+  <div class="foot"><span>Updated 10 Nov 2026</span><span>Comment FABLE · 1/8</span></div>
+</section>
+
+<!-- 2 · IN 30 SECONDS -->
+<section class="page">
+  <div class="tab"><b>01</b> Fable 5.2 in 30 seconds</div>
+  <h2>Anthropic's most powerful <span class="hot">public</span> model</h2>
+  <p>Released 9 Nov 2026. Up to <b>30% faster</b> than Fable 5.1, and it trips its safety filters <b>less than half as often</b>. On real remote-work projects (Remote Labor Index) it scores <b>41.3%</b> vs <b>21.3%</b> for Opus 5.5.</p>
+  <div class="two" style="margin-top:34px">
+    <div class="card"><h3 style="color:var(--red)">Use it for</h3><ul><li>Big code migrations</li><li>Multi-agent builds</li><li>Deep research</li><li>Long, open-ended problems</li></ul></div>
+    <div class="card"><h3>Skip it for</h3><ul><li>Quick questions</li><li>Everyday coding</li><li>Most security &amp; biology work (it blocks these)</li><li>Business automation (Gemini 4 Carbon scores higher)</li></ul></div>
+  </div>
+  <div class="row" style="margin-top:34px">
+    <div class="shot" style="flex:1"><img src="img/c_s33.4.jpg" style="height:175px;object-position:50% 38%"></div>
+    <div class="shot" style="flex:1"><img src="img/c_s49.6.jpg" style="height:175px;object-position:50% 45%"></div>
+  </div>
+  <div class="foot"><span>Source: anthropic.com launch post</span><span>2/8</span></div>
+</section>
+
+<!-- 3 · BEFORE YOU START -->
+<section class="page">
+  <div class="tab"><b>02</b> Before you start</div>
+  <h2>Check your plan<br>and <span class="hot">update</span></h2>
+  <div class="card">
+    <p><b>Pro and standard Team seats:</b> Fable is included until <b>16 Nov</b>, up to half of your weekly limit.<br><b>Max and premium seats:</b> Fable can use up to 50% of your weekly limit.</p>
+  </div>
+  <p style="margin-top:34px">Fable 5.2 needs <b>Claude Code v2.1.321 or later</b>. In your terminal:</p>
+  <div class="term" style="margin-top:22px"><div class="bar"><i></i><i></i><i></i><span>terminal</span></div>
+<pre><span class="dim">$</span> <span class="cmd">claude --version</span>
+<span class="dim">$</span> <span class="cmd">claude update</span>
+<span class="dim"># update if the version is below 2.1.321</span></pre></div>
+  <div class="note"><p><b>Seeing "Requires usage credits" next to Fable?</b> Your plan bills Fable to usage credits right now. Claude Code asks once before using them. Check your plan and the launch offer at support.claude.com before you continue.</p></div>
+  <div class="foot"><span>Source: Claude Code model docs · Claude Help Center</span><span>3/8</span></div>
+</section>
+
+<!-- 4 · STEP 1 -->
+<section class="page">
+  <div class="tab"><b>03</b> Step 1</div>
+  <h2>Keep <span class="hot">Opus</span> as your main model</h2>
+  <p>Opus 5.5 does all the routine work: reading files, edits, small fixes. Start Claude Code, then type:</p>
+  <div class="term" style="margin-top:26px"><div class="bar"><i></i><i></i><i></i><span>claude</span></div>
+<pre><span class="acc">&gt;</span> <span class="cmd">/model opus</span></pre></div>
+  <p class="cap">Recreated example · or launch with  claude --model opus</p>
+  <div class="note"><p>Tip: in the <code>/model</code> picker, <b>Enter</b> saves it as your default for new sessions; <b>s</b> switches for this session only.</p></div>
+  <div class="shot" style="margin-top:36px;width:620px"><img src="img/c_s59.3.jpg" style="height:370px"></div>
+  <div class="foot"><span>Source: Claude Code model docs</span><span>4/8</span></div>
+</section>
+
+<!-- 5 · STEP 2 -->
+<section class="page">
+  <div class="tab"><b>04</b> Step 2 · the trick</div>
+  <h2>Add Fable as the <span class="hot">advisor</span></h2>
+  <p>Opus keeps working, and only calls Fable at the big moments: before it picks an approach, when an error keeps coming back, and before it says it's done.</p>
+  <div class="term" style="margin-top:26px"><div class="bar"><i></i><i></i><i></i><span>claude</span></div>
+<pre><span class="acc">&gt;</span> <span class="cmd">/advisor fable</span>
+<span class="ok">Advisor set to</span> <span class="dim">… Fable</span></pre></div>
+  <p class="cap">Recreated example · Claude Code confirms with "Advisor set to" + the model name</p>
+  <div class="row" style="margin-top:30px">
+    <div class="shot" style="flex:1"><img src="img/c_s68.8.jpg"></div>
+    <div style="flex:1">
+      <ul style="padding-left:30px">
+        <li style="font-size:27px">Turn it off: <code>/advisor off</code></li>
+        <li style="font-size:27px">One session only: <code>claude --advisor fable</code></li>
+        <li style="font-size:27px">If it sends you to <code>/model fable</code>, accept the one-time usage-credits prompt there, switch back with <code>/model opus</code>, then repeat <code>/advisor fable</code>.</li>
+      </ul>
+    </div>
+  </div>
+  <div class="foot"><span>Source: code.claude.com/docs/en/advisor</span><span>5/8</span></div>
+</section>
+
+<!-- 6 · STEP 3 -->
+<section class="page">
+  <div class="tab"><b>05</b> Step 3</div>
+  <h2>Start on <span class="hot">low</span> effort</h2>
+  <p>Fable 5.2 defaults to <b>medium</b>. Higher effort thinks longer and burns more of your limit. On Humanity's Last Exam, Fable on <b>low</b> matched Opus 5.5's best score for <b>under a tenth of the cost</b>.</p>
+  <div class="term" style="margin-top:26px"><div class="bar"><i></i><i></i><i></i><span>claude</span></div>
+<pre><span class="acc">&gt;</span> <span class="cmd">/effort low</span>
+<span class="dim"># levels: low · medium · high · xhigh · max
+# /effort        opens the slider
+# /effort auto   back to the default</span></pre></div>
+  <p class="cap">Recreated example</p>
+  <div class="row" style="margin-top:26px;align-items:center">
+    <div class="shot" style="width:470px;flex:none"><img src="img/c_s75.4.jpg" style="height:380px"></div>
+    <div class="note" style="margin-top:0"><p>Only raise effort when the answer isn't good enough. Go up one level at a time.</p></div>
+  </div>
+  <div class="foot"><span>Source: Claude Code model docs · Anthropic launch post</span><span>6/8</span></div>
+</section>
+
+<!-- 7 · STEP 4 -->
+<section class="page">
+  <div class="tab"><b>06</b> Step 4</div>
+  <h2>Fable for the <span class="hot">one hard</span> problem</h2>
+  <p>Got the migration, the multi-agent build or the research task you've been putting off? Switch the main model to Fable just for that, then switch back.</p>
+  <div class="term" style="margin-top:26px"><div class="bar"><i></i><i></i><i></i><span>claude</span></div>
+<pre><span class="acc">&gt;</span> <span class="cmd">/model fable</span>
+<span class="dim">  … work on the hard problem …</span>
+<span class="acc">&gt;</span> <span class="cmd">/model opus</span></pre></div>
+  <p class="cap">Recreated example</p>
+  <div class="row" style="margin-top:28px">
+    <div class="shot" style="flex:1"><img src="img/c_s40.6.jpg"></div>
+    <div class="card" style="flex:1">
+      <p style="font-size:28px"><b>Want a second opinion now?</b> Ask in your prompt:</p>
+      <p style="font-size:27px;margin-top:12px"><code>consult the advisor before you continue</code></p>
+      <p style="font-size:28px;margin-top:18px"><b>Watch your limit:</b> <code>/usage</code> shows the session totals, including advisor calls.</p>
+    </div>
+  </div>
+  <div class="foot"><span>Source: Claude Code advisor + model docs</span><span>7/8</span></div>
+</section>
+
+<!-- 8 · CHEAT SHEET -->
+<section class="page">
+  <div class="tab"><b>07</b> Cheat sheet</div>
+  <h2>Save this <span class="hot">page</span></h2>
+  <div class="card">
+    <table>
+      <tr><td>claude update</td><td>Get v2.1.321+ (needed for Fable 5.2)</td></tr>
+      <tr><td>/model opus</td><td>Opus 5.5 for everyday work</td></tr>
+      <tr><td>/advisor fable</td><td>Fable weighs in at the big decisions</td></tr>
+      <tr><td>/effort low</td><td>Cheapest thinking; raise only if needed</td></tr>
+      <tr><td>/model fable</td><td>Fable as main, for the one hard problem</td></tr>
+      <tr><td>/advisor off</td><td>Turn the advisor off</td></tr>
+      <tr><td>/usage</td><td>See how much you've used</td></tr>
+    </table>
+  </div>
+  <div class="note"><p><b>Deadline:</b> Pro and standard Team plans include Fable until <b>16 Nov</b>. Spend your Fable time on hard problems before then.</p></div>
+  <div style="margin-top:34px">
+    <p class="src"><b>Sources (checked 10 Nov 2026):</b><br>anthropic.com/claude-fable-and-mythos-5-2 · code.claude.com/docs/en/advisor · code.claude.com/docs/en/model-config · support.claude.com/en/articles/15424964-claude-fable-models-on-your-plan<br>Plans and offers change. Check support.claude.com for the latest.</p>
+  </div>
+  <div class="foot"><span>Terminal images are recreated examples</span><span>8/8</span></div>
+</section>
+</body></html>

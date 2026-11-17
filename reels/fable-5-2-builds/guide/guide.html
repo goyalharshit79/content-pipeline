@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>The Fable 5.2 build guide • AI Build Room</title>
+<style>
+@page{size:1080px 1350px;margin:0}
+*{box-sizing:border-box}
+body{margin:0;background:#f5eddf;color:#241a15;font:27px/1.37 "Segoe UI",Arial,sans-serif}
+.page{position:relative;width:1080px;height:1350px;padding:74px 82px 80px;page-break-after:always;background:radial-gradient(ellipse at 92% 0%,#f9e1cb 0%,transparent 48%),#f5eddf;overflow:hidden}
+.page:last-child{page-break-after:auto}
+header{display:flex;justify-content:space-between;padding-bottom:20px;border-bottom:3px solid #261a16;font-size:20px;font-weight:750;letter-spacing:.13em;text-transform:uppercase}
+.eyebrow{color:#a93420;text-transform:uppercase;font-size:21px;font-weight:800;letter-spacing:.15em;margin:42px 0 6px}
+h1,h2,h3,p{margin:0}
+h1,h2{font-family:Georgia,serif;font-weight:700;line-height:1;letter-spacing:-.05em}
+h1{font-size:96px;max-width:870px}
+h2{font-size:76px;margin-bottom:28px}
+.lede{font-size:32px;line-height:1.32;max-width:870px;margin:24px 0 35px}
+.index{list-style:none;margin:44px 0 0;padding:0;border-top:2px solid #b09a86}
+.index li{border-bottom:2px solid #b09a86;padding:14px 4px;display:flex;align-items:center;gap:23px}
+.index b{font-size:20px;color:#a93420;font-family:Consolas,monospace}
+.index span{font-weight:650}
+.entry{border-top:2px solid #b09a86;padding:16px 0 18px}
+.entry:last-of-type{border-bottom:2px solid #b09a86}
+.entry h3{font:700 35px/1.13 Georgia,serif;margin-bottom:8px}
+.entry p{font-size:25px;line-height:1.34}
+.tag{display:inline-block;color:#97321f;font-size:17px;font-weight:800;letter-spacing:.10em;text-transform:uppercase;margin-bottom:5px}
+.links{font-size:21px;margin-top:8px;display:flex;flex-wrap:wrap;gap:16px}
+a{color:#8b2c18;text-decoration:underline;text-underline-offset:4px;font-weight:650}
+aside{border-left:6px solid #a93420;background:#f1ddc9;padding:15px 22px;margin-top:24px;font-size:23px}
+footer{position:absolute;left:82px;right:82px;bottom:46px;border-top:2px solid #b09a86;padding-top:14px;display:flex;justify-content:space-between;font-size:19px;letter-spacing:.06em;font-weight:700}
+.steps{display:grid;gap:13px;margin:16px 0 24px}
+.step{font-size:24px;line-height:1.28}
+.step b{color:#8b2c18}
+pre{white-space:pre-wrap;word-break:normal;background:#241a15;color:#fff0de;padding:27px 30px;border-radius:12px;font:23px/1.39 Consolas,monospace;margin:16px 0 22px}
+.note{font-size:22px;margin-top:15px}
+</style>
+</head>
+<body>
+<section class="page">
+<header><span>AI Build Room</span><span>Launch notebook / 10 Nov 2026</span></header>
+<div class="eyebrow">Claude Fable 5.2</div>
+<h1>What people<br>built with it</h1>
+<p class="lede">A field guide to projects from Anthropic, early testers and creators who shared their work around launch. Open the originals, then make a small project of your own.</p>
+<ul class="index">
+<li><b>01</b><span>Games &amp; interactive worlds</span></li>
+<li><b>02</b><span>Video &amp; motion design</span></li>
+<li><b>03</b><span>Science &amp; research</span></li>
+<li><b>04</b><span>Hardware &amp; software engineering</span></li>
+<li><b>05</b><span>Business &amp; work</span></li>
+<li><b>06</b><span>Your first build</span></li>
+</ul>
+<p class="note">Fable 5.2 launched on 9 November 2026. Project labels distinguish things you can open from clips, preprints and reported tests. <a href="https://www.anthropic.com/claude-fable-and-mythos-5-2">Anthropic’s launch write-up</a></p>
+<footer><span>@aibuildroom</span><span>01 / 07</span></footer>
+</section>
+<section class="page">
+<header><span>AI Build Room</span><span>Build guide</span></header>
+<div class="eyebrow">Category 01</div>
+<h2>Games &amp;<br>interactive worlds</h2>
+<article class="entry"><span class="tag">Anthropic builder • Playable prototype</span><h3>Saltline</h3><p>Felix Rieseberg asked for a first-person shooter. The result is a rainy cargo port with custom models, textures and sound. He reports one prompt, roughly eight hours and an estimated $550 at API rates.</p><div class="links"><a href="https://claude.ai/artifact/BGY1SztrAYcJQHSsnHHGmp">Play Saltline</a><a href="https://x.com/felixrieseberg/status/2119925633564463609">Watch Felix’s original</a></div></article>
+<article class="entry"><span class="tag">Creator • Original demo</span><h3>Eight dreamlike worlds</h3><p>Kevin Ngo shared a browser boat ride. He credits Tripo for 3D models and Suno for the in-game music alongside Fable.</p><div class="links"><a href="https://x.com/kevin_t_ngo/status/2119868968307695818">Watch Kevin’s demo</a></div></article>
+<article class="entry"><span class="tag">Early tester • Live project</span><h3>Portals</h3><p>Ethan Mollick asked for a hands-off flight through interconnected worlds. The project repository lists 471 worlds at its 9 November snapshot. The worlds render in the browser.</p><div class="links"><a href="https://portals-endless-worlds.netlify.app/">Enter Portals</a><a href="https://github.com/emollick/ai-portals">Browse the code</a></div></article>
+<aside>Try a one-room game first. Give it a single mechanic, a win condition and a restart button. Play it twice and report the first thing that feels off.</aside>
+<footer><span>@aibuildroom</span><span>02 / 07</span></footer>
+</section>
+<section class="page">
+<header><span>AI Build Room</span><span>Build guide</span></header>
+<div class="eyebrow">Category 02</div>
+<h2>Video &amp;<br>motion design</h2>
+<article class="entry"><span class="tag">Creator • Original clip</span><h3>Convex explainer</h3><p>Rasmic used Fable 5.2 to make an animated product explainer for Convex. Watch how diagrams and moving type carry the explanation.</p><div class="links"><a href="https://x.com/Rasmic/status/2119919466163093768">Watch the original</a></div></article>
+<article class="entry"><span class="tag">Creator • Editable recreation</span><h3>A reference clip rebuilt in HyperFrames</h3><p>Miguel07Code shared a recreation made with Fable and HyperFrames. This workflow produces editable scene code from a reference clip.</p><div class="links"><a href="https://x.com/Miguel07Code/status/2119904748900167836">See the original post</a></div></article>
+<article class="entry"><span class="tag">Higgsfield Studio • Workflow demo</span><h3>TORQK and Bombay bazaar</h3><p>Higgsfield Studio shows a Blender launch film made with Claude and multiple agents. Its Bombay bazaar demo shows six shots rendered with Three.js.</p><div class="links"><a href="https://higgsfield.ai/@higgsfield.studio/blogs/one-claude-operator-ten-helpers-how-the-torqk-launch-film-was-made">TORQK breakdown</a><a href="https://x.com/higgsfield_ai/status/2119918834841010320">Bombay bazaar clip</a></div></article>
+<aside>Higgsfield announced a limited, three-day free trial for its MCP media tools inside Claude. The offer renews into paid Higgsfield Ultra unless canceled. Check eligibility and terms before activation. <a href="https://x.com/higgsfield/status/2119884452054937656">Trial announcement</a> · <a href="https://higgsfield.ai/mcp?tab=claude">Connector page</a></aside>
+<footer><span>@aibuildroom</span><span>03 / 07</span></footer>
+</section>
+<section class="page">
+<header><span>AI Build Room</span><span>Build guide</span></header>
+<div class="eyebrow">Category 03</div>
+<h2>Science &amp; research</h2>
+<article class="entry"><span class="tag">Anthropic • Theoretical physics preprints</span><h3>Two black-hole calculations</h3><p>Anthropic reports that Fable found an abrupt black-hole formation transition in a small model universe. In a separate calculation, it found a limit of a technique used to rule out candidate quantum-gravity theories in a simplified setting.</p><div class="links"><a href="https://hexagonmath.org/2611.00175v1">Hawking–Page preprint</a><a href="https://hexagonmath.org/2611.00174v1">Modular bootstrap preprint</a></div></article>
+<article class="entry"><span class="tag">Anthropic • Reported formalization</span><h3>Fermat’s Last Theorem in Lean</h3><p>About 1,000 Fable agents turned the existing mathematical result into a proof a computer can check, in 30 hours. Formalizing a proof means writing its logic in a language such as Lean.</p><div class="links"><a href="https://claude.dev/blog/safely-scaling-multi-agent-teams-with-fable-5-2/">Read the methods</a></div></article>
+<article class="entry"><span class="tag">Early tester • Research draft</span><h3>The One-Dollar Company</h3><p>Mollick asked Fable to find an entrepreneurship question and analyze public data. It investigated changes in business registration fees. Mollick says the analysis was never actually preregistered and the results still needed full human verification.</p><div class="links"><a href="https://the-one-dollar-company.netlify.app">Read the project</a><a href="https://www.oneusefulthing.org/p/fable-52-and-jagged-agi">Read Mollick’s account</a></div></article>
+<footer><span>@aibuildroom</span><span>04 / 07</span></footer>
+</section>
+<section class="page">
+<header><span>AI Build Room</span><span>Build guide</span></header>
+<div class="eyebrow">Category 04</div>
+<h2>Hardware &amp;<br>software engineering</h2>
+<article class="entry"><span class="tag">Anthropic + Diode • Physical prototypes</span><h3>Three working electronics builds</h3><p>A voice-assistant hub, a USB speakerphone and a virtual pet. Fable designed circuit boards, enclosures and firmware. Diode’s engineers fabricated and assembled the devices.</p><div class="links"><a href="https://www.anthropic.com/research/claude-electronics-design">See the devices and design process</a></div></article>
+<article class="entry"><span class="tag">Anthropic • Internal experiment</span><h3>A laptop that boots a prototype OS</h3><p>Starting from an empty folder, Fable coordinated over 1,000 subagents over eight days. Anthropic’s demo shows the prototype running on a laptop. It includes a kernel, drivers, file storage and a windowed interface.</p><div class="links"><a href="https://www.anthropic.com/claude-fable-and-mythos-5-2">Watch the boot demo in the launch write-up</a></div></article>
+<article class="entry"><span class="tag">Anthropic • Robotics demo</span><h3>Robots doing physical tasks</h3><p>Anthropic showed Fable-controlled robots unscrewing a bottle cap, solving a puzzle cube and drawing. The launch write-up also reports a separate evaluation on a simulated two-arm robot.</p><div class="links"><a href="https://www.anthropic.com/claude-fable-and-mythos-5-2">Watch the robotics demo</a><a href="https://robodojo-benchmark.com/">Explore RoboDojo</a></div></article>
+<footer><span>@aibuildroom</span><span>05 / 07</span></footer>
+</section>
+<section class="page">
+<header><span>AI Build Room</span><span>Build guide</span></header>
+<div class="eyebrow">Category 05</div>
+<h2>Business &amp; work</h2>
+<article class="entry"><span class="tag">Early tester • Live business demo</span><h3>Prebid Brief</h3><p>Fable turned local government meeting agendas into sample sales leads for equipment suppliers. It also drafted pricing and a marketing plan. Mollick stopped the experiment at a demo.</p><div class="links"><a href="https://prebid-brief-demo.netlify.app">Open the demo</a><a href="https://www.oneusefulthing.org/p/fable-52-and-jagged-agi">Read the experiment</a></div></article>
+<article class="entry"><span class="tag">Early customer • Proxy evaluation</span><h3>Jump Trading’s research workflow</h3><p>In an evaluation resembling a quantitative research task, the model planned work, wrote code, coordinated and submitted jobs. This was a reported evaluation run.</p><div class="links"><a href="https://www.anthropic.com/claude-fable-and-mythos-5-2">See Research and analysis</a></div></article>
+<article class="entry"><span class="tag">Anthropic • Production engineering</span><h3>Python-to-Rust service migration</h3><p>Anthropic says a team of agents using a prerelease version of Fable 5.2 migrated a critical service from Python to Rust. It reported around 26 times faster startup for that service.</p><div class="links"><a href="https://www.anthropic.com/claude-fable-and-mythos-5-2">See Coding</a></div></article>
+<article class="entry"><span class="tag">Early tester • Live educational project</span><h3>Reconstructing Auden’s course</h3><p>Mollick had Fable rebuild a 1941 literature course as a browsable site, with material on the 35 major works on the reading list.</p><div class="links"><a href="https://auden-english-135.netlify.app">Explore the course</a><a href="https://github.com/emollick/auden-class">Browse the code</a></div></article>
+<footer><span>@aibuildroom</span><span>06 / 07</span></footer>
+</section>
+<section class="page">
+<header><span>AI Build Room</span><span>Build guide</span></header>
+<div class="eyebrow">Your first build</div>
+<h2>Make a tiny lead tracker</h2>
+<p class="lede">Try the Prebid idea at a scale you can verify in one sitting. Use sample data and one self-contained file.</p>
+<div class="steps">
+<div class="step"><b>01 / Open a fresh chat.</b> Select Fable 5.2 if your plan offers it, or use the Claude model you already have.</div>
+<div class="step"><b>02 / Paste the prompt.</b> Save the result as leads.html and open it in your browser, or use the artifact preview if Claude offers one.</div>
+<div class="step"><b>03 / Check the result.</b> Select “Planning.” You should see two leads. Open each card and verify that its source note matches the prompt.</div>
+</div>
+<pre>Build a one-page lead tracker as a self-contained HTML file. Use only these fictional leads:
+
+Lakeside Park | Planning | Parks agenda, item 4
+North Street Pump | Design | Water agenda, item 7
+Community Courts | Planning | Council agenda, item 2
+
+Show the three leads as cards with project and stage. Add a stage filter and a detail button that reveals the source note. Use no external scripts or services. Make it readable on a phone. Give me the file and a three-step test.</pre>
+<p class="note">For your second pass, ask for one change, such as a button to clear the filter. Run the same test again after the edit.</p>
+<p class="note"><a href="https://support.claude.com/en/articles/15424964-claude-fable-models-on-your-plan">Fable plan and access details</a></p>
+<footer><span>@aibuildroom</span><span>07 / 07</span></footer>
+</section>
+</body>
+</html>

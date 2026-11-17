@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Claude Code Workflow Cheat Sheet</title>
+<style>
+@font-face{font-family:Barlow;src:url(../../../studio/fonts/BarlowCondensed-ExtraBold.ttf);font-weight:800}
+@font-face{font-family:Barlow;src:url(../../../studio/fonts/BarlowCondensed-Bold.ttf);font-weight:700}
+@font-face{font-family:Oswald;src:url(../../../studio/fonts/Oswald-var.ttf)}
+@font-face{font-family:Figtree;src:url(../../../studio/fonts/Figtree-var.ttf)}
+@font-face{font-family:JBM;src:url(../../../studio/fonts/JetBrainsMono-700-normal.woff2);font-weight:700}
+@font-face{font-family:JBM;src:url(../../../studio/fonts/JetBrainsMono-500-normal.woff2);font-weight:500}
+:root{--paper:#F5EFE6;--card:#FFFDF9;--ink:#191614;--red:#F2542D;--grey:#8a8076;--dark:#15161A}
+@page{size:1080px 1350px;margin:0}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--paper);color:var(--ink);font-family:Figtree,sans-serif;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.page{width:1080px;height:1350px;padding:84px 80px 70px;position:relative;overflow:hidden;page-break-after:always;background:var(--paper)}
+.page:last-child{page-break-after:auto}
+.tab{display:inline-flex;align-items:center;gap:14px;font-family:Oswald;font-size:26px;letter-spacing:2px;text-transform:uppercase}
+.tab b{background:var(--red);color:#fff;border-radius:50%;width:46px;height:46px;display:grid;place-items:center;font-family:Barlow;font-size:28px}
+h1{font-family:Barlow;font-weight:800;font-size:108px;line-height:.95;text-transform:uppercase;margin:28px 0 18px}
+h2{font-family:Barlow;font-weight:800;font-size:80px;line-height:.98;text-transform:uppercase;margin:24px 0 20px}
+.hot{color:var(--red);text-decoration:underline;text-decoration-color:var(--ink);text-decoration-thickness:10px;text-underline-offset:10px}
+p,li{font-size:30px;line-height:1.42}
+p+p{margin-top:14px}
+.lead{font-size:33px;color:#3a332e}
+.card{background:var(--card);border:3px solid var(--ink);border-radius:26px;box-shadow:12px 14px 0 var(--ink);padding:28px 34px}
+.term{background:var(--dark);border:3px solid var(--ink);border-radius:22px;box-shadow:12px 14px 0 var(--ink);overflow:hidden;font-family:JBM}
+.term .bar{display:flex;gap:10px;align-items:center;padding:14px 22px;border-bottom:2px solid #2a2b30}
+.term .bar i{width:15px;height:15px;border-radius:50%;background:#555;display:block}
+.term .bar i:first-child{background:var(--red)}
+.term .bar span{margin-left:auto;color:#8a8076;font-size:20px;font-weight:500}
+.term pre{padding:22px 30px 26px;font-family:JBM;font-size:27px;line-height:1.55;color:#E9E4DC;white-space:pre-wrap}
+.term .cmd{color:#fff;font-weight:700}.term .dim{color:#8a8076;font-weight:500}.term .acc{color:var(--red);font-weight:700}
+.cap{font-family:Oswald;font-size:20px;letter-spacing:1.5px;color:var(--grey);text-transform:uppercase;margin-top:18px}
+.row{display:flex;gap:36px;align-items:flex-start}
+.shot{border:3px solid var(--ink);border-radius:22px;box-shadow:10px 12px 0 var(--ink);overflow:hidden;background:#fff}
+.shot img{display:block;width:100%;object-fit:cover}
+.pill{display:inline-block;background:var(--ink);color:#fff;font-family:Oswald;letter-spacing:2px;font-size:24px;padding:10px 22px;border-radius:40px;text-transform:uppercase}
+.pill.red{background:var(--red)}
+code{font-family:JBM;font-weight:700;background:#E6E3DC;border-radius:8px;padding:2px 10px;font-size:.9em}
+.note{border-left:10px solid var(--red);background:var(--card);padding:20px 26px;border-radius:0 18px 18px 0;margin-top:28px}
+.note p{font-size:27px}
+.foot{position:absolute;left:80px;right:80px;bottom:40px;display:flex;justify-content:space-between;font-family:Oswald;font-size:20px;letter-spacing:2px;color:var(--grey);text-transform:uppercase}
+ul{padding-left:34px}li{margin:6px 0}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:30px}
+.two h3{font-family:Barlow;font-weight:800;font-size:42px;text-transform:uppercase;margin-bottom:8px}
+.two li{font-size:26px;margin:4px 0}
+table{width:100%;border-collapse:collapse;font-size:26px}
+td{padding:13px 10px;border-bottom:2px solid #E0D6C8;vertical-align:top}
+td:first-child{font-family:JBM;font-weight:700;font-size:23px;white-space:nowrap;padding-right:24px}
+.rule td:first-child{font-family:Oswald;font-weight:600;font-size:28px;letter-spacing:1px}
+.src{font-size:19px;line-height:1.5;color:#5a524b;word-break:break-all}
+</style></head><body>
+
+<!-- 1 · COVER -->
+<section class="page">
+  <div class="tab"><b>★</b> Claude Code · cheat sheet</div>
+  <h1>Pick the right<br><span class="hot">workflow</span></h1>
+  <p class="lead">How I run my job, side projects and this Instagram page on Claude's $20 Pro plan, and almost never hit the limit. Three workflows, when to use each, and the exact commands.</p>
+  <div class="row" style="margin-top:40px">
+    <div class="shot" style="width:340px;flex:none"><img src="img/s_hook.jpg"></div>
+    <div class="card" style="flex:1">
+      <div class="pill red">Inside</div>
+      <ul style="margin-top:20px">
+        <li>Why your limit runs out</li>
+        <li><b>Workflow 1</b> · one session, plan first</li>
+        <li>The mistake: one long, mixed chat</li>
+        <li><b>Workflow 2</b> · separate sessions</li>
+        <li><b>Workflow 3</b> · orchestrator + workers</li>
+        <li>My rule + more savings</li>
+        <li>Cheat sheet</li>
+      </ul>
+    </div>
+  </div>
+  <div class="foot"><span>Updated 13 Nov 2026</span><span>Comment WORKFLOW · 1/8</span></div>
+</section>
+
+<!-- 2 · WHY THE LIMIT RUNS OUT -->
+<section class="page">
+  <div class="tab"><b>01</b> Why your limit runs out</div>
+  <h2>Every message carries the <span class="hot">whole chat</span></h2>
+  <p>Claude Code sends your full conversation with every request. Prompt caching makes re-reading it cheaper, but a one-line question in a chat that has been open all day still draws usage for everything above it.</p>
+  <div class="card" style="margin-top:30px">
+    <p><b>Pro plan limits work on two clocks:</b> a rolling 5-hour window and a weekly cap. Both are shared between claude.ai, the desktop app and Claude Code.</p>
+  </div>
+  <p style="margin-top:30px">See where your usage goes. On Pro it shows your plan bars and what's eating them (subagents, MCP servers, long context):</p>
+  <div class="term" style="margin-top:20px"><div class="bar"><i></i><i></i><i></i><span>claude</span></div>
+<pre><span class="acc">&gt;</span> <span class="cmd">/usage</span>
+<span class="acc">&gt;</span> <span class="cmd">/context</span>   <span class="dim"># what fills the context right now</span></pre></div>
+  <p class="cap">Recreated example</p>
+  <div class="foot"><span>Source: code.claude.com/docs/en/costs</span><span>2/8</span></div>
+</section>
+
+<!-- 3 · WORKFLOW 1 -->
+<section class="page">
+  <div class="tab"><b>02</b> Workflow 1</div>
+  <h2>One session, <span class="hot">plan first</span></h2>
+  <p><b>Use it for:</b> one clear job. A bug fix, a caption, a small feature. Have Claude plan before it touches any code, so it doesn't burn tokens guessing.</p>
+  <div class="term" style="margin-top:24px"><div class="bar"><i></i><i></i><i></i><span>terminal</span></div>
+<pre><span class="dim">$</span> <span class="cmd">claude --permission-mode plan</span>
+<span class="dim"># or, inside a session: press Shift+Tab until
+# the status bar shows  ⏸ plan mode on</span></pre></div>
+  <p class="cap">Recreated example</p>
+  <div class="row" style="margin-top:26px">
+    <div class="shot" style="width:440px;flex:none"><img src="img/s_one.jpg" style="height:420px;object-position:50% 40%"></div>
+    <div class="note" style="margin-top:0"><p>In plan mode Claude reads and proposes, and edits nothing until you approve.</p><p><b>Wrong direction?</b> Press <code>Esc</code> to stop. <code>/rewind</code> (or double <code>Esc</code>) goes back to a checkpoint.</p></div>
+  </div>
+  <div class="foot"><span>Source: Claude Code common workflows · costs</span><span>3/8</span></div>
+</section>
+
+<!-- 4 · THE MISTAKE -->
+<section class="page">
+  <div class="tab"><b>03</b> The mistake</div>
+  <h2>One long chat for <span class="hot">five jobs</span></h2>
+  <p>A reel hook, a bug, an email, an app feature and your taxes, all in one chat. Each reply re-reads every one of them, so the chat gets more expensive with every message.</p>
+  <div class="shot" style="margin-top:26px;width:100%"><img src="img/s_mistake.jpg" style="height:380px;object-position:50% 46%"></div>
+  <div class="term" style="margin-top:30px"><div class="bar"><i></i><i></i><i></i><span>claude</span></div>
+<pre><span class="acc">&gt;</span> <span class="cmd">/rename reel-hooks</span>  <span class="dim"># name it</span>
+<span class="acc">&gt;</span> <span class="cmd">/clear</span>              <span class="dim"># fresh start</span>
+<span class="acc">&gt;</span> <span class="cmd">/resume</span>             <span class="dim"># go back to it</span></pre></div>
+  <p class="cap">Recreated example · /clear costs nothing; /compact re-reads the chat to summarise it</p>
+  <div class="foot"><span>Source: code.claude.com/docs/en/costs</span><span>4/8</span></div>
+</section>
+
+<!-- 5 · WORKFLOW 2 -->
+<section class="page">
+  <div class="tab"><b>04</b> Workflow 2</div>
+  <h2>Separate sessions for <span class="hot">separate work</span></h2>
+  <p><b>Use it for:</b> jobs that don't depend on each other. My reels live in one session and my app in another. Each one stays short, and I start fresh when a job's done.</p>
+  <div class="term" style="margin-top:24px"><div class="bar"><i></i><i></i><i></i><span>two terminals</span></div>
+<pre><span class="dim">$</span> <span class="cmd">claude --worktree reels</span>
+<span class="dim">$</span> <span class="cmd">claude --worktree app</span>    <span class="dim"># second terminal</span>
+<span class="dim"># each gets its own checkout:</span>
+<span class="dim"># edits never collide</span>
+<span class="dim">$</span> <span class="cmd">claude --continue</span>  <span class="dim"># last session</span></pre></div>
+  <p class="cap">Recreated example · worktrees need a git repo with at least one commit</p>
+  <div class="row" style="margin-top:24px">
+    <div class="shot" style="width:440px;flex:none"><img src="img/s_two.jpg" style="height:300px;object-position:50% 45%"></div>
+    <div class="note" style="margin-top:0"><p>Not in a git repo (notes, content folders)? Just open a new terminal and run <code>claude</code>. Keep one job per session.</p></div>
+  </div>
+  <div class="foot"><span>Source: Claude Code common workflows</span><span>5/8</span></div>
+</section>
+
+<!-- 6 · WORKFLOW 3 -->
+<section class="page">
+  <div class="tab"><b>05</b> Workflow 3</div>
+  <h2>Orchestrator + <span class="hot">workers</span></h2>
+  <p><b>Use it for:</b> wide jobs only. Research across many sources, or reading a big codebase. The main Claude hands pieces to subagents, and each one works in its own context and sends back only a summary.</p>
+  <div class="term" style="margin-top:22px"><div class="bar"><i></i><i></i><i></i><span>.claude/agents/researcher.md</span></div>
+<pre><span class="dim">---</span>
+<span class="cmd">name:</span> researcher
+<span class="cmd">description:</span> Reads sources and returns a short summary
+<span class="cmd">tools:</span> Read, Grep, Glob, WebFetch
+<span class="acc">model: haiku</span>   <span class="dim"># cheaper model for the workers</span>
+<span class="dim">---</span></pre></div>
+  <p class="cap">Then ask: "use the researcher subagent to …"</p>
+  <div class="note"><p><b>The cost:</b> Anthropic reports multi-agent setups use about <b>15× the tokens</b> of a normal chat. Their docs say agent teams use about <b>7×</b> a standard session (with teammates in plan mode). Worth it only when the job is really wide.</p></div>
+  <div class="foot"><span>Sources: Anthropic engineering blog · sub-agents + costs docs</span><span>6/8</span></div>
+</section>
+
+<!-- 7 · THE RULE -->
+<section class="page">
+  <div class="tab"><b>06</b> My rule</div>
+  <h2>Match the workflow to <span class="hot">the job</span></h2>
+  <div class="card">
+    <table class="rule">
+      <tr><td>Small job?</td><td>One session, plan first</td></tr>
+      <tr><td>Separate jobs?</td><td>Separate sessions (or worktrees)</td></tr>
+      <tr><td>Big research?</td><td>Workers, on a cheaper model</td></tr>
+    </table>
+  </div>
+  <div class="two" style="margin-top:36px">
+    <div class="card"><h3 style="color:var(--red)">Also saves usage</h3><ul><li>Sonnet for most coding, Opus for the hard calls (<code>/model</code>)</li><li><code>/effort low</code> on simple tasks</li><li>Keep CLAUDE.md under ~200 lines</li></ul></div>
+    <div class="card"><h3>Avoid</h3><ul><li>One chat open all day</li><li>Vague asks like "improve this codebase"</li><li>Spawning workers for a one-file fix</li></ul></div>
+  </div>
+  <div class="shot" style="margin-top:30px"><img src="img/s_rule.jpg" style="height:190px;object-position:50% 42%"></div>
+  <div class="foot"><span>Source: code.claude.com/docs/en/costs</span><span>7/8</span></div>
+</section>
+
+<!-- 8 · CHEAT SHEET -->
+<section class="page">
+  <div class="tab"><b>07</b> Cheat sheet</div>
+  <h2>Save this <span class="hot">page</span></h2>
+  <div class="card">
+    <table>
+      <tr><td>Shift+Tab</td><td>Cycle to plan mode (plan before edits)</td></tr>
+      <tr><td>claude --permission-mode plan</td><td>Start a session in plan mode</td></tr>
+      <tr><td>/clear</td><td>Fresh context for an unrelated job</td></tr>
+      <tr><td>/rename · /resume</td><td>Name a session, come back to it</td></tr>
+      <tr><td>claude --worktree &lt;name&gt;</td><td>Isolated parallel session</td></tr>
+      <tr><td>claude --continue</td><td>Resume the last session in this folder</td></tr>
+      <tr><td>model: haiku</td><td>In a subagent file: cheaper workers</td></tr>
+      <tr><td>/usage · /context</td><td>See what's using your limit</td></tr>
+      <tr><td>/effort low</td><td>Less thinking on simple tasks</td></tr>
+    </table>
+  </div>
+  <div style="margin-top:30px">
+    <p class="src"><b>Sources (checked 13 Nov 2026):</b><br>code.claude.com/docs/en/costs · code.claude.com/docs/en/common-workflows · code.claude.com/docs/en/sub-agents · anthropic.com/engineering/multi-agent-research-system<br>Plans and limits change. Check claude.com/pricing and your /usage screen for the latest.</p>
+  </div>
+  <div class="foot"><span>Terminal images are recreated examples · @aiwithharshit</span><span>8/8</span></div>
+</section>
+</body></html>

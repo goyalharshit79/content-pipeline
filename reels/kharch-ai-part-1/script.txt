@@ -1,0 +1,8 @@
+Where did my money go?
+I built Kharch AI to answer that without logging every payment.
+Connect Gmail, and it pulls expenses from your transaction emails.
+Then AI sorts them into categories like food, shopping, and transport.
+So those scattered payments become one spending breakdown.
+And when I want the details, I can ask how this week compares with the last.
+<pauses>And there's an MCP server too, so I can ask Claude or ChatGPT about my spending.
+<pauses>In part two, I'll show you how the app and that connection work.

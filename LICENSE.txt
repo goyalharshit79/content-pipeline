@@ -1,0 +1,33 @@
+RAHUXAI REEL KIT: LICENSE
+
+Copyright (c) 2026 Rahuxai (rahuxai.com), founded by Rahul Gupta. All rights reserved.
+
+By buying the Rahuxai Reel Kit you get a personal, non-transferable licence to use it as described below.
+
+YOU CAN
+
+* Use the kit to make videos for yourself, your business and your clients, including paid client work.
+* Publish the videos you make anywhere, forever. The videos you make are yours.
+* Change the kit for your own use (new props, new modes, your own themes and presets).
+* Install it on the computers you personally use.
+
+YOU CAN'T
+
+* Resell, share, give away, lend, sublicense, upload or publish the kit or any part of it (code, engines, scenes and scene library, guides, prompts, tools), whether changed or unchanged.
+* Put the kit, or anything copied or adapted from it, inside another product you distribute: a template pack, course, community, membership, app, SaaS, plugin, "skill", prompt pack or AI tool.
+* Share one purchase across a team or company. Each person who uses the kit needs their own licence (contact us for team pricing).
+* Use the kit's files to train or fine-tune an AI model.
+
+REFUNDS
+
+If you get a refund, this licence ends. Delete every copy of the kit. Videos you already made stay yours.
+
+THIRD-PARTY PARTS
+
+Bundled fonts are under the SIL Open Font License (see studio/fonts/FONTS.md). three.js (MIT) and Playwright (Apache-2.0) are under their own open-source licences. Voices are subject to your ElevenLabs (or other provider) plan terms. Logos, footage, screenshots and trademarks you add to your videos are your responsibility.
+
+NO WARRANTY
+
+The kit is provided "as is", without warranty of any kind. Results depend on your topic, ideas, voice and account. Nothing here promises views, followers or income.
+
+Questions: email contact@rahuxai.com (rahuxai.com).

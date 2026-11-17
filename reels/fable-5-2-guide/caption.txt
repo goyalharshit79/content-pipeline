@@ -1,0 +1,5 @@
+Fable 5.2 is in Claude Pro and standard Team plans only until 16 Nov (up to half your weekly limit). Here's when it's worth it, where it falls short, and how to make it last: keep Opus 5.5 as your main model and run /advisor fable, and start Fable on low effort.
+
+Comment FABLE and I'll send you the full setup.
+
+#Claude #Anthropic #AItools #ClaudeCode #FableAI

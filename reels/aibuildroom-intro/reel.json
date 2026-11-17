@@ -1,0 +1,49 @@
+{
+  "style": "print",
+  "name": "aibuildroom-intro",
+  "cta": {
+    "keyword": "BUILD"
+  },
+  "presenter": {
+    "skin": "#D99A78",
+    "hair": "messy",
+    "hairColor": "#1F1718",
+    "beard": "full",
+    "beardColor": "#2A1E1B",
+    "beanie": false,
+    "glasses": true,
+    "glassesStyle": "square",
+    "glassesColor": "#2B2B30",
+    "glassesW": 5,
+    "top": "collar",
+    "topColor": "#586B52",
+    "innerColor": "#46563F",
+    "accessories": [],
+    "face": "adult"
+  },
+  "captions": {
+    "emphasize": [
+      "workbench",
+      "dropped",
+      "goose",
+      "drama",
+      "prompt",
+      "agent",
+      "click",
+      "approve",
+      "Harshit",
+      "automate"
+    ]
+  },
+  "theme": {
+    "preset": "studio",
+    "paper": "#F5EFE6"
+  },
+  "brand": {
+    "handle": "@aiwithharshit"
+  },
+  "language": "en-IN",
+  "tail": 0.9,
+  "music": "audio/workbench-bed.wav",
+  "sfx_gain": -4
+}

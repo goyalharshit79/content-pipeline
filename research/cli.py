@@ -10,6 +10,7 @@ from typing import Any, List, Optional
 
 from src.brief import build_brief, handoff
 from src.tools.analysis_tools import build_ideation_payload, calculate_outliers
+from src.tools.triage_tools import triage_outliers
 from src.tools.instagram_tools import (
     ig_extract_and_transcribe_reel,
     ig_fetch_profile_reels,
@@ -226,6 +227,12 @@ def build_parser() -> argparse.ArgumentParser:
         help="Number of top outliers to output (default: 10)",
     )
 
+    an_triage = an_sub.add_parser("triage", help="Filter outliers cheaply with Jev before enrichment")
+    an_triage.add_argument("--outliers-filepath", required=True)
+    an_triage.add_argument("--niche", required=True)
+    an_triage.add_argument("--min-prob", type=float, default=0.5)
+    an_triage.add_argument("--max-items", type=int, default=None, help="Maximum items to assess; remaining items pass through")
+
     # analysis build-payload
     an_pay = an_sub.add_parser(
         "build-payload",
@@ -317,6 +324,8 @@ def main(argv: Optional[List[str]] = None) -> int:
                     min_outlier_multiplier=args.min_outlier_multiplier,
                     top_n=args.top_n,
                 )
+            elif args.action == "triage":
+                res = triage_outliers(args.outliers_filepath, args.niche, args.min_prob, args.max_items)
             elif args.action == "build-payload":
                 res = build_ideation_payload(
                     outliers_filepath=args.outliers_filepath,

@@ -1,0 +1,5 @@
+Five categories of projects people built with Fable 5.2, from a playable shooter to a working laptop OS and a sales-lead prototype.
+
+Comment FABLE for the PDF with the demos, sources and a starter prompt.
+
+#Claude #Fable52 #AIBuildRoom #ClaudeCode #AIProjects

@@ -1,0 +1,108 @@
+{
+    "continuity":  "One shared factory geography and material vocabulary. Overview opener -\u003e current station -\u003e mechanism and useful output -\u003e next destination CTA.",
+    "approval_gates":  [
+                           "each episode script",
+                           "voice check and owner audio review",
+                           "design pack before scenes",
+                           "current-draft editorial/pace/effort checks before final export"
+                       ],
+    "art_direction":  "Miniature mechanical factory only: cream enamel, copper/brass, walnut, restrained teal; distinct working process mechanisms and visible transfer.",
+    "pipeline_station_count":  8,
+    "evidence_rule":  "Use real project artifacts. Do not invent metrics, claim autonomous posting or imply measured account improvement without Insights.",
+    "episode_count":  9,
+    "title":  "How I am Building My AI Content Pipeline",
+    "current":  "01-overview",
+    "format":  "1080x1920,30fps",
+    "reference_project":  "reels/factory-style-demo-v2",
+    "episode_target":  "35-50s plus silent one-second opening",
+    "brand":  "@aiwithharshit",
+    "language":  "en-IN",
+    "episodes":  [
+                     {
+                         "slug":  "01-overview",
+                         "part":  1,
+                         "next":  "Finding ideas worth making",
+                         "state":  "awaiting_visual_review",
+                         "title":  "The whole content factory",
+                         "promise":  "Understand how an idea moves through the pipeline and where human judgment belongs.",
+                         "export":  "reels/content-factory-series/01-overview/out/content-factory-01-overview.mp4",
+                         "duration_seconds":  40,
+                         "release_verified":  true
+                     },
+                     {
+                         "slug":  "02-research",
+                         "part":  2,
+                         "next":  "Turning a selected idea into a brief",
+                         "state":  "planned",
+                         "title":  "Finding ideas with evidence",
+                         "promise":  "Filter candidates for relevance, compare usable evidence, and preserve sources and uncertainty."
+                     },
+                     {
+                         "slug":  "03-brief",
+                         "part":  3,
+                         "next":  "Writing a script people can follow",
+                         "state":  "planned",
+                         "title":  "The brief before the script",
+                         "promise":  "Choose one audience, angle, promise and supported takeaway."
+                     },
+                     {
+                         "slug":  "04-script",
+                         "part":  4,
+                         "next":  "Voice and word timing",
+                         "state":  "planned",
+                         "title":  "Writing a script people can follow",
+                         "promise":  "Turn the brief into a hook, beats, rehooks, payoff and ask; check it and approve it."
+                     },
+                     {
+                         "slug":  "05-voice",
+                         "part":  5,
+                         "next":  "Designing the reel before coding",
+                         "state":  "planned",
+                         "title":  "Voice first, animation second",
+                         "promise":  "Generate narration, measure delivery and use its real word clock."
+                     },
+                     {
+                         "slug":  "06-design",
+                         "part":  6,
+                         "next":  "Building scenes around words",
+                         "state":  "planned",
+                         "title":  "Designing the reel before coding",
+                         "promise":  "Plan a coherent world, precise shot cards, shared props and a finished reference scene."
+                     },
+                     {
+                         "slug":  "07-animation",
+                         "part":  7,
+                         "next":  "Review, repair and export",
+                         "state":  "planned",
+                         "title":  "Building scenes around words",
+                         "promise":  "Build scenes and transitions against the approved narration and shot cards."
+                     },
+                     {
+                         "slug":  "08-review",
+                         "part":  8,
+                         "next":  "Learning from posted results",
+                         "state":  "planned",
+                         "title":  "Why a rendered video is not finished",
+                         "promise":  "Inspect a real draft, repair a finding and pass release checks before export."
+                     },
+                     {
+                         "slug":  "09-feedback",
+                         "part":  9,
+                         "next":  "Next chapter: apply the lessons to a new reel",
+                         "state":  "planned",
+                         "title":  "Making the pipeline learn",
+                         "promise":  "Connect actual posted Insights to script lines and scene decisions; separate observations from guesses."
+                     }
+                 ],
+    "created":  "2026-11-17",
+    "voice":  "Gnani Timbre v3 / Harshad",
+    "series_cta":  "Follow every part to understand each process; receive the entire pipeline free at the end of the series.",
+    "giveaway":  {
+                     "price":  "free",
+                     "authorized_by":  "Owner request on 2026-11-17",
+                     "distribution":  "owner-authored workflow and tools; licensed studio/vendor files and credentials excluded; resolve packaging before publishing offer",
+                     "timing":  "end of nine-part series",
+                     "delivery":  "to be prepared"
+                 },
+    "overlay_policy":  "No floating promotional/follow-series/free-giveaway banners over the factory. Use approved narration and regular word captions for CTA. Keep branding,title,episode number,station status and progress rail."
+}

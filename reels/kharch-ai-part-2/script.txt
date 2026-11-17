@@ -1,0 +1,10 @@
+Can't track your spending?
+Your transaction emails already hold part of the answer.
+That's what I used to build Kharch AI from part one.
+Here's the pipeline: Gmail supplies the transaction emails.
+The backend uses AI to extract details like the amount and merchant, and assign a category.
+It saves that transaction, so the dashboard can show where spending adds up.
+Those saved transactions also power the chat assistant when you ask about your spending.
+MCP lets connected AI apps call those transaction tools.
+<pauses>Need a solution like this? Message me.
+<pauses>In part three: the tech stack, authentication, and how MCP tools work.

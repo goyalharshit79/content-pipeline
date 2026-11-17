@@ -1,0 +1,32 @@
+{
+    "checked":  "2026-11-17",
+    "count_type":  "none",
+    "sources":  [
+                    {
+                        "path":  "README.md",
+                        "section":  "Run the workflow",
+                        "claim":  "Research, brief approval, local production, publication handoff and post review"
+                    },
+                    {
+                        "path":  "AGENTS.md",
+                        "section":  "Reel flow",
+                        "claim":  "Owner script approval, voice check, design/build/release and performance lessons"
+                    },
+                    {
+                        "path":  "studio/KIT.md",
+                        "section":  "C-G",
+                        "claim":  "Word-timed production, editorial review, correction and verified export"
+                    },
+                    {
+                        "path":  "research/README.md",
+                        "section":  "Research and review",
+                        "claim":  "Candidate filtering, source verification and selected-idea handoff"
+                    },
+                    {
+                        "path":  "studio/playbook/lessons.md",
+                        "section":  "From the user",
+                        "claim":  "Miniature stations must visibly work and depict their real steps"
+                    }
+                ],
+    "external_claims":  false
+}

@@ -1,0 +1,9 @@
+{
+  "draftRevision": "99158f7e20868c503a1fcb2d84f55e83e337550f5bfed5fc79720cb4c0fec81d",
+  "verdict": "pass",
+  "hookAndPayoff": "Saltline and a running prototype OS are visible in the thumbnail. The cold open expands to an actual clip montage and a five-category index by 9 seconds. The CTA gives the promised PDF and a small starter.",
+  "claimsAndSources": "Checked against the original linked creator posts, Anthropic release and electronics articles, Hexagon preprint, Mollick write-up and live Prebid demo in sources.json. Saltline time and cost remain attributed. Fermat is formalization of an existing proof. Jump is a proxy evaluation. Higgsfield renewal is explicit.",
+  "visualFlow": "Creator footage advances inside a constant evidence frame, with cuts on project or chapter changes. Around 26.8 s the boat enters the blossom world. Around 63 s the official hardware schematic is visible. Around 89–92 s the capture moves from the Prebid homepage to a sample issue. Research documents and editorial diagrams are labeled separately.",
+  "captionsAndFraming": "Reviewed decoded frames across all chapters at 216x384, plus full design frames. Fixed long titles and restored apostrophes and source-credit separators. Motion on the labeled diagrams is centered to preserve the first and last columns. Captions, credits and the CTA stay above the platform controls.",
+  "audio": "Gnani full narration, 302 timed words, with 35 word-cued effects and an original quiet synth bed. Mix measured approximately -14 LUFS integrated. Review copy includes a one-second silent cover hold."
+}

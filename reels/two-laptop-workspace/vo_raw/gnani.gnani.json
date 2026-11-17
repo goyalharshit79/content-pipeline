@@ -1,0 +1,13 @@
+{
+  "provider": "gnani",
+  "endpoint": "https://api.vachana.ai/api/v1/tts/inference",
+  "model": "timbre-v3.0",
+  "voice": "Harshad",
+  "language": "en-IN",
+  "native_speed": 1.0,
+  "characters": 717,
+  "request_sha256": "844669d5d397b7bd117b92045f1b549f7d7eb0ef12309151bc17211ff970254f",
+  "audio_sha256": "16622a9dab5964a45852b725302c67b33a225d9b52e0ab3d53a7873db79a6f9d",
+  "seconds": 41.04,
+  "synthesis_requests": 1
+}

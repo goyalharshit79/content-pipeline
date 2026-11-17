@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(node studio/tools/kit.mjs:*)",
+      "Bash(node studio/tools/checkup.mjs:*)",
+      "Bash(python3 studio/tools/voice.py:*)",
+      "Bash(python3 studio/tools/take.py:*)",
+      "Bash(python3 studio/tools/voicebank.py:*)",
+      "Bash(python3 studio/tools/sound.py:*)",
+      "Bash(python3 studio/tools/pace.py:*)",
+      "Bash(python3 studio/tools/effort.py:*)",
+      "Bash(python3 studio/tools/glyphs.py:*)",
+      "Bash(ffmpeg:*)",
+      "Bash(ffprobe:*)"
+    ]
+  }
+}

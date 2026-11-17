@@ -1,0 +1,31 @@
+{
+  "style": "print",
+  "name": "",
+  "cta": {
+    "keyword": "REEL"
+  },
+  "presenter": {
+    "skin": "#D99A78",
+    "hair": "messy",
+    "hairColor": "#1F1718",
+    "beard": "full",
+    "beardColor": "#2A1E1B",
+    "beanie": false,
+    "glasses": true,
+    "glassesStyle": "square",
+    "glassesColor": "#2B2B30",
+    "glassesW": 5,
+    "top": "collar",
+    "topColor": "#586B52",
+    "innerColor": "#46563F",
+    "accessories": [],
+    "face": "adult"
+  },
+  "captions": {
+    "emphasize": []
+  },
+  "theme": "studio",
+  "brand": {
+    "handle": ""
+  }
+}

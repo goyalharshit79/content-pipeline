@@ -1,0 +1,4 @@
+The payment alerts were there. The spending picture wasn't.
+I built Kharch AI to turn transaction emails into categorized expenses. Its MCP server also connects those expense tools to Claude and ChatGPT. Part 2 shows how the app and MCP connection work.
+
+#KharchAI #ExpenseTracker #PersonalFinance #BuildInPublic #AIProjects

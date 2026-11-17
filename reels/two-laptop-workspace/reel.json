@@ -1,0 +1,41 @@
+{
+  "style": "print",
+  "name": "two-laptop-workspace",
+  "cta": {
+    "keyword": "LAPTOP"
+  },
+  "presenter": {
+    "skin": "#D99A78",
+    "hair": "messy",
+    "hairColor": "#1F1718",
+    "beard": "full",
+    "beardColor": "#2A1E1B",
+    "beanie": false,
+    "glasses": true,
+    "glassesStyle": "square",
+    "glassesColor": "#2B2B30",
+    "glassesW": 5,
+    "top": "collar",
+    "topColor": "#586B52",
+    "innerColor": "#46563F",
+    "accessories": [],
+    "face": "adult",
+    "dock": {
+      "x": 865,
+      "y": 1990,
+      "s": 0.58
+    }
+  },
+  "captions": {
+    "emphasize": [],
+    "size": 76,
+    "maxW": 820,
+    "y": 320
+  },
+  "theme": "studio",
+  "brand": {
+    "handle": ""
+  },
+  "language": "en-IN",
+  "tail": 0.8
+}

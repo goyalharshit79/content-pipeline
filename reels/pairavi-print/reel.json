@@ -1,0 +1,58 @@
+{
+  "style": "print",
+  "name": "pairavi-print-v2",
+  "presenter": {
+    "skin": "#D99A78",
+    "hair": "messy",
+    "hairColor": "#1F1718",
+    "beard": "full",
+    "beardColor": "#2A1E1B",
+    "beanie": false,
+    "glasses": true,
+    "glassesStyle": "square",
+    "glassesColor": "#2B2B30",
+    "glassesW": 5,
+    "top": "collar",
+    "topColor": "#586B52",
+    "innerColor": "#46563F",
+    "accessories": [],
+    "face": "adult",
+    "dock": {
+      "x": 871,
+      "y": 1980,
+      "s": 0.69
+    }
+  },
+  "captions": {
+    "emphasize": [
+      "bank",
+      "ninety",
+      "Fable",
+      "India",
+      "next",
+      "clause",
+      "stamina",
+      "phone",
+      "starter",
+      "comment",
+      "GitHub"
+    ]
+  },
+  "theme": "studio",
+  "brand": {
+    "handle": "@aibuildroom"
+  },
+  "voice": {
+    "provider": "gnani",
+    "gnani_model": "timbre-v3.0",
+    "gnani_voice": "Harshad",
+    "language": "en-IN",
+    "gnani_speed": 1,
+    "speed": 1,
+    "cut_silence": false,
+    "trim_edges": false,
+    "whisper_model": "small"
+  },
+  "language": "en",
+  "tail": 1.2
+}
